@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6IjJhRC9FQkhSWWVtL2N4YWE2Q25hUnc9PSIsInZhbHVlIjoieU9RWU5sd1NUVkxyOUt1QnNxZFVLN1NxbVZMWkdkQ0gvOUJwL0Z0ZVdrSVdZTkpNbVdjRWwvRllJZ0c5elFQUDBZNWFMRG5VTi9KT05SNFNBUjBqZ3pyaGx5S2lhRVFXR0hPZndoVDFwb2NFVjNKUHB3aVViRWpsOXhIVUpBVW8iLCJtYWMiOiI1YjMxNWYzNTU1ZjEzYTRlMDhiZGQ0NzM0YWI3ZmU0Y2U5NTc1ODc3MDBjODY3MGQzNjlkYjE3ZDMzYmZmZmU0IiwidGFnIjoiIn0%3D",
+      "domain": "jubilant-darkness-qidltchfum5o.on-vapor.com",
+      "path": "/",
+      "expires": 1761981465.074444,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "laravel_session",
+      "value": "eyJpdiI6Ii9OaHlKYmZEWU83ZUxrTUNUV2dGUWc9PSIsInZhbHVlIjoiSjErNUtzVkJWVlVYV1M5UURWNDVJYnREc0pRSWIxanNrRTE0eXhEbUtkdnlndzVwdTBtNnJiOW44NU9YaTZBek81SGhNMlhJUzJiZ0Z4ZjNmcml6VlZEZWNFSko2THN0eGtzY1dBSVoybSt5SkpKOFJ1UEZNSTNVR2dzTTBIRE0iLCJtYWMiOiI4MWY0ZTcwZmVhYTY0YTZjMTBjNTM5MDBkNzJkNDNhNzM1N2YzMjU3YmM0NjVhMmMxNjI1NDZhNDQ5OGE0MTc5IiwidGFnIjoiIn0%3D",
+      "domain": "jubilant-darkness-qidltchfum5o.on-vapor.com",
+      "path": "/",
+      "expires": 1761981465.074574,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "7bIz5HdUTdYnrt0CwOak1JVQuG4gLzsn2y2h2rY1jrA-1761381523.5373118-1.0.1.1-jc9H1yJYKQ._Aphev0pGrrzlnoVQN3ch9AO8Sjzcn.CCMv6HTMj2beyt6_fnO8ZfRBp_9c.bt.R.xu87nQwRPd8gaMHleF2NWBhK7Kp9tOqeZcOO8uW.mInBL_qL9ocg",
+      "domain": "jubilant-darkness-qidltchfum5o.on-vapor.com",
+      "path": "/",
+      "expires": 1761383325.074638,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

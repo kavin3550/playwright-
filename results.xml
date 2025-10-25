@@ -1,0 +1,56 @@
+<testsuites id="" name="" tests="3" failures="1" skipped="0" errors="0" time="114.8640519999992">
+<testsuite name="Department.spec.js" timestamp="2025-10-25T08:38:51.732Z" hostname="chromium" tests="3" failures="1" skipped="0" time="110.409" errors="0">
+<testcase name="Create Department: NEW DEPARTMENT" classname="Department.spec.js" time="27.85">
+<system-out>
+<![CDATA[✅ Department Created: NEW DEPARTMENT
+ Pass: NEW DEPARTMENT
+]]>
+</system-out>
+</testcase>
+<testcase name="Create Department: BIO TECHNOLOGY" classname="Department.spec.js" time="19.284">
+<system-out>
+<![CDATA[✅ Department Created: BIO TECHNOLOGY
+ Pass: BIO TECHNOLOGY
+]]>
+</system-out>
+</testcase>
+<testcase name="Create Department: MATHS" classname="Department.spec.js" time="63.275">
+<failure message="Department.spec.js:20:3 Create Department: MATHS" type="FAILURE">
+<![CDATA[  [chromium] › Department.spec.js:20:3 › Create Department: MATHS ──────────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\Department-Create-Department-MATHS-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\Department-Create-Department-MATHS-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\Department-Create-Department-MATHS-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\Department-Create-Department-MATHS-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[ Fail: MATHS
+
+[[ATTACHMENT|test-results\Department-Create-Department-MATHS-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Department-Create-Department-MATHS-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\Department-Create-Department-MATHS-chromium\trace.zip]]
+]]>
+</system-out>
+<system-err>
+<![CDATA[Error details: DepartmentName is not defined
+]]>
+</system-err>
+</testcase>
+</testsuite>
+</testsuites>
